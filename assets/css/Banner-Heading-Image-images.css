@@ -1,0 +1,27 @@
+.fit-cover {
+  object-fit: cover;
+}
+
+svg {
+  cursor: not-allowed;
+}
+
+#body_solicitud_servicio {
+  background-color: var(--bs-light);
+}
+
+.firmaDiv {
+  position: relative;
+  top: 230px;
+  width: 100%;
+}
+
+.epacio {
+  position: relative;
+  top: 250px;
+}
+
+.damage-section {
+  text-align: center;
+}
+

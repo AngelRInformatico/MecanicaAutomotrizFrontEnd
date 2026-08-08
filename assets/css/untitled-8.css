@@ -1,0 +1,4 @@
+.rating:not(:checked) > label:hover, .rating:not(:checked) > label:hover ~ label {
+  color: #ff9e0b;
+}
+
